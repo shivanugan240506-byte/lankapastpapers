@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lanka Past Papers | Sri Lanka</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #172554;
+}
+
+header {
+    background: #102b55;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #102b55, #0879b9);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 28px;
+}
+
+.search {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    background: white;
+    padding: 6px;
+    border-radius: 8px;
+}
+
+.search input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 14px;
+    font-size: 15px;
+    min-width: 0;
+}
+
+.search button {
+    background: #f59e0b;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card a {
+    display: inline-block;
+    background: #1261a0;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+}
+
+.language {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    margin-top: 45px;
+}
+
+.language h2 {
+    margin-bottom: 20px;
+}
+
+.language span {
+    display: inline-block;
+    background: #e0f2fe;
+    color: #075985;
+    padding: 12px 22px;
+    margin: 7px;
+    border-radius: 7px;
+}
+
+footer {
+    background: #102b55;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 50px;
+    line-height: 2;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Lanka<span>PastPapers</span></div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#papers">Past Papers</a>
+        <a href="#languages">Languages</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Sri Lanka Past Papers</h1>
+    <p>Your Gateway to Exam Success 🇱🇰</p>
+
+    <div class="search">
+        <input type="text" id="searchInput"
+        placeholder="Search your examination...">
+        <button onclick="searchPapers()">Search</button>
+    </div>
+</section>
+
+<section class="container" id="papers">
+
+    <div class="section-title">
+        <h2>Explore Past Papers</h2>
+        <p>Find examination papers for your studies</p>
+    </div>
+
+    <div class="cards" id="paperCards">
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Grade 5 Scholarship</h3>
+            <p>Past Papers and Model Papers</p>
+            <a href="#">Explore Papers</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📘</div>
+            <h3>G.C.E. O/L</h3>
+            <p>Ordinary Level Examination Papers</p>
+            <a href="#">Explore Papers</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>G.C.E. A/L</h3>
+            <p>Advanced Level Examination Papers</p>
+            <a href="#">Explore Papers</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📝</div>
+            <h3>Term Test Papers</h3>
+            <p>Grade 1 to Grade 13</p>
+            <a href="#">Explore Papers</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="language" id="languages">
+    <h2>Available Languages</h2>
+    <span>தமிழ் - Tamil</span>
+    <span>සිංහල - Sinhala</span>
+    <span>English</span>
+</section>
+
+<footer>
+    <h3>LankaPastPapers</h3>
+    <p>Your Gateway to Exam Success</p>
+    <p>© 2026 LankaPastPapers. All Rights Reserved.</p>
+</footer>
+
+<script>
+function searchPapers() {
+    let input = document.getElementById("searchInput")
+        .value.toLowerCase();
+
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        card.style.display =
+            card.innerText.toLowerCase().includes(input)
+            ? "block" : "none";
+    });
+}
+</script>
+
+</body>
+</html>
